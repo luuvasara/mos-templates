@@ -1,0 +1,52 @@
+{
+  "name": "DiskSpeed",
+  "repo": "jbartlett777/diskspeed",
+  "registry": "https://hub.docker.com/r/jbartlett777/diskspeed",
+  "network": "bridge",
+  "custom_ip": null,
+  "default_shell": "bash",
+  "privileged": true,
+  "extra_parameters": "--restart=unless-stopped",
+  "post_parameters": null,
+  "web_ui_url": "http://[IP]:[PORT:8888]/",
+  "icon": null,
+  "project": "https://github.com/jbartlett777/DiskSpeed",
+  "support": "https://github.com/jbartlett777/DiskSpeed/issues",
+  "readme_url": "https://raw.githubusercontent.com/jbartlett777/DiskSpeed/master/README.md",
+  "description": "Measures the read speed of each disk from its start to its end and keeps the results, so that a disk that is getting slower can be seen, also when SMART reports nothing.\r\n\r\nPrivileged, because it has to see the disks and their controllers. A container with this right can read and change everything on the server, so run it only as long as you need it.\r\n\r\nWhat it sends: at every scan the disk models and hashes of the serial numbers go to the author's Hard Drive Database (strangejourney.net), and your public IP address is looked up and sent with requests for drive pictures. SMART data is sent only if you agree at the first scan, benchmark results only when you press the button for it.\r\n\r\nSSDs are measured through a test file on their file system. To allow that, add a path before you create the container: host ex. /mnt/cache, container /mnt/UNRAID, mode rw. Leave it out for hard disks, the container then has no access to your files through a path.",
+  "category": [
+    "System",
+    "Monitoring"
+  ],
+  "architecture": [
+    "amd64"
+  ],
+  "paths": [
+    {
+      "name": "Results",
+      "host": "/mnt/cache/appdata/diskspeed",
+      "container": "/tmp/DiskSpeed",
+      "mode": "rw",
+      "description": "Where the results and settings are kept, ex. /mnt/cache/appdata/diskspeed. Use a pool that is always mounted, otherwise the history is gone after an update of the container.",
+      "required": true,
+      "display": "always",
+      "default": null
+    }
+  ],
+  "ports": [
+    {
+      "name": "Web page",
+      "host": "18888",
+      "container": "8888",
+      "protocol": "tcp",
+      "description": "Port of the DiskSpeed page on this server, ex. 18888. Anyone who can open it can start benchmarks: the page has no sign-in.",
+      "required": true,
+      "mask": false,
+      "display": "always",
+      "default": null
+    }
+  ],
+  "variables": [],
+  "devices": [],
+  "labels": []
+}
