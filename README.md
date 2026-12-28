@@ -13,6 +13,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [Disk Activity](https://github.com/luuvasara/mos-disk-activity) | plugin | Shows which container, virtual machine or program keeps a disk busy or awake |
 | [Apprise Notifications](https://github.com/luuvasara/mos-apprise) | plugin | Sends MOS notifications to Telegram, email, ntfy, Discord and more than a hundred other services |
 | [User Scripts Import](https://github.com/luuvasara/mos-userscripts) | plugin | Turns a copy of Unraid's User Scripts folder into cron jobs on MOS |
+| [Feature Preview](https://github.com/luuvasara/mos-feature-preview) | plugin | Our proposed changes to MOS, before they are merged, behind one switch; for MOS 0.6.4 |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.

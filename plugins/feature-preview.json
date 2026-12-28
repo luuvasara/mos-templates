@@ -1,0 +1,18 @@
+{
+  "name": "Feature Preview",
+  "description": "Feature preview for MOS: our proposed changes, before they are merged, on a released MOS 0.6.4. Early fixes and features, one switch, off by default.",
+  "category": [
+    "Utilities"
+  ],
+  "repository": "https://github.com/luuvasara/mos-feature-preview",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/feature-preview.png",
+  "homepage": "https://github.com/luuvasara/mos-feature-preview",
+  "support": "https://github.com/luuvasara/mos-feature-preview/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-feature-preview/main/README.md",
+  "architecture": [
+    "amd64"
+  ]
+}
