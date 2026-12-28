@@ -11,6 +11,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [Lookout](https://github.com/luuvasara/mos-lookout) | plugin | Log checker: finds known errors in the server's logs and says what each means and what to check |
 | [CVE Lens](https://github.com/luuvasara/mos-cve-lens) | plugin | Vulnerability scanner: finds known CVEs in Docker images and the MOS system with Trivy |
 | [Disk Activity](https://github.com/luuvasara/mos-disk-activity) | plugin | Shows which container, virtual machine or program keeps a disk busy or awake |
+| [Apprise Notifications](https://github.com/luuvasara/mos-apprise) | plugin | Sends MOS notifications to Telegram, email, ntfy, Discord and more than a hundred other services |
 | [User Scripts Import](https://github.com/luuvasara/mos-userscripts) | plugin | Turns a copy of Unraid's User Scripts folder into cron jobs on MOS |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 

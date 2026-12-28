@@ -1,0 +1,14 @@
+{
+  "name": "Apprise Notifications",
+  "description": "Sends MOS notifications (alerts) to Telegram, email, ntfy, Discord, Signal and more than a hundred other services with Apprise. Works without Docker and without the array.",
+  "category": ["Utilities", "System"],
+  "repository": "https://github.com/luuvasara/mos-apprise",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/apprise.png",
+  "homepage": "https://github.com/luuvasara/mos-apprise",
+  "support": "https://github.com/luuvasara/mos-apprise/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-apprise/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
