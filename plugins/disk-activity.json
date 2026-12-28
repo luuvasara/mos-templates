@@ -1,0 +1,14 @@
+{
+  "name": "Disk Activity",
+  "description": "Shows which container, virtual machine or program keeps a disk busy or awake on a MOS NAS server, and which file it used.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-disk-activity",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/disk-activity.png",
+  "homepage": "https://github.com/luuvasara/mos-disk-activity",
+  "support": "https://github.com/luuvasara/mos-disk-activity/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-disk-activity/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
