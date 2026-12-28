@@ -1,6 +1,6 @@
 {
   "name": "MCP Server",
-  "description": "Lets an AI client of your choice ask MOS what is going on. Read only, off until you turn it on.",
+  "description": "MCP server: lets an LLM or AI assistant of your choice ask MOS what is going on. Read only, off until you turn it on.",
   "category": ["AI", "System"],
   "repository": "https://github.com/luuvasara/mos-mcp",
   "driver": false,
