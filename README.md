@@ -9,6 +9,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [MCP Server](https://github.com/luuvasara/mos-mcp) | plugin | MCP server: lets an LLM or AI assistant of your choice ask MOS what is going on |
 | [Mover](https://github.com/luuvasara/mos-mover) | plugin | Moves folders from one storage pool to another, by schedule or by hand |
 | [Lookout](https://github.com/luuvasara/mos-lookout) | plugin | Log checker: finds known errors in the server's logs and says what each means and what to check |
+| [CVE Lens](https://github.com/luuvasara/mos-cve-lens) | plugin | Vulnerability scanner: finds known CVEs in Docker images and the MOS system with Trivy |
 | [User Scripts Import](https://github.com/luuvasara/mos-userscripts) | plugin | Turns a copy of Unraid's User Scripts folder into cron jobs on MOS |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
