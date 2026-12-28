@@ -1,0 +1,19 @@
+{
+  "name": "Lookout",
+  "description": "Log checker for MOS: finds known errors in the logs (syslog, Docker, libvirt, API, SnapRAID) and says what each means, what to check and which are harmless. For troubleshooting a NAS or homelab server.",
+  "category": [
+    "Utilities"
+  ],
+  "repository": "https://github.com/luuvasara/mos-lookout",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/lookout.png",
+  "homepage": "https://github.com/luuvasara/mos-lookout",
+  "support": "https://github.com/luuvasara/mos-lookout/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-lookout/main/README.md",
+  "architecture": [
+    "amd64",
+    "arm64"
+  ]
+}
