@@ -5,7 +5,7 @@
   "repository": "https://github.com/luuvasara/mos-mcp",
   "driver": false,
   "settings": true,
-  "icon": "",
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/mcp.png",
   "homepage": "https://github.com/luuvasara/mos-mcp",
   "support": "https://github.com/luuvasara/mos-mcp/issues",
   "author": "luuvasara",
