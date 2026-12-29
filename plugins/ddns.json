@@ -1,0 +1,14 @@
+{
+  "name": "Dynamic DNS",
+  "description": "Keeps a DNS name pointing at a server whose public address changes: a page for qdm12/ddns-updater, which does the updating. Use your router instead if it can.",
+  "category": ["Network"],
+  "repository": "https://github.com/luuvasara/mos-ddns",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-ddns/main/images/ddns.png",
+  "homepage": "https://github.com/luuvasara/mos-ddns",
+  "support": "https://github.com/luuvasara/mos-ddns/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-ddns/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
