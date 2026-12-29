@@ -1,0 +1,14 @@
+{
+  "name": "Server Checkup",
+  "description": "Alerts for MOS through its own notifications: failing disks (SMART, NVMe), degraded or missing ZFS and Btrfs pools, stopped or unhealthy containers, failed cron jobs, stopped UPS monitoring, and a nearly full boot stick or memory. Also points out settings that cause trouble later, ex. a certificate about to end, container logs without a size limit or SSH with a password only, and changes nothing. Says when things are well again. For NAS and homelab server monitoring.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-server-checkup",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/server-checkup.png",
+  "homepage": "https://github.com/luuvasara/mos-server-checkup",
+  "support": "https://github.com/luuvasara/mos-server-checkup/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}

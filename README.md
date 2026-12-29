@@ -17,6 +17,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [Synology Hardware](https://github.com/luuvasara/mos-synology-hardware) | plugin | For a Synology DS2415+ NAS with DX1215 expansion unit: which disk is in which drive bay, bay LED blink, fan state and temperatures |
 | [System Tuning](https://github.com/luuvasara/mos-system-tuning) | plugin | Sets the ZFS cache's memory limit, kernel values and kernel modules loaded at start |
 | [Dynamic DNS](https://github.com/luuvasara/mos-ddns) | plugin | DDNS (dynamic DNS): keeps a DNS name pointing at the server's changing public address, with ddns-updater |
+| [Server Checkup](https://github.com/luuvasara/mos-server-checkup) | plugin | Health monitoring and alerts: disks (SMART), ZFS and Btrfs pools, containers, cron jobs, UPS monitoring, and settings that cause trouble later |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.
