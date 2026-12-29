@@ -1,0 +1,14 @@
+{
+  "name": "Scrub and Self-Test",
+  "description": "Scheduled ZFS scrubs and disk self-tests (short and long) on MOS, one at a time, with a MOS notification when something is wrong. Reads the results of ZFS and Btrfs scrubs and of drive self-tests; a scrub or test that was stopped is never reported as a success. Sleeping disks are left asleep unless you choose otherwise. For NAS and homelab server maintenance.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-scrub-self-test",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/scrub-self-test.png",
+  "homepage": "https://github.com/luuvasara/mos-scrub-self-test",
+  "support": "https://github.com/luuvasara/mos-scrub-self-test/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
