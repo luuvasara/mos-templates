@@ -1,0 +1,18 @@
+{
+  "name": "Synology Hardware",
+  "description": "Synology DS2415+ NAS with DX1215 expansion unit: which disk is in which bay, bay lights, fan state and temperatures.",
+  "category": [
+    "Utilities"
+  ],
+  "repository": "https://github.com/luuvasara/mos-synology-hardware",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/synology-hardware.png",
+  "homepage": "https://github.com/luuvasara/mos-synology-hardware",
+  "support": "https://github.com/luuvasara/mos-synology-hardware/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-synology-hardware/main/README.md",
+  "architecture": [
+    "amd64"
+  ]
+}
