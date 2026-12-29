@@ -15,6 +15,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [User Scripts Import](https://github.com/luuvasara/mos-userscripts) | plugin | Turns a copy of Unraid's User Scripts folder into cron jobs on MOS |
 | [Feature Preview](https://github.com/luuvasara/mos-feature-preview) | plugin | Our proposed changes to MOS, before they are merged, behind one switch; for MOS 0.6.4 |
 | [Synology Hardware](https://github.com/luuvasara/mos-synology-hardware) | plugin | For a Synology DS2415+ NAS with DX1215 expansion unit: which disk is in which drive bay, bay LED blink, fan state and temperatures |
+| [System Tuning](https://github.com/luuvasara/mos-system-tuning) | plugin | Sets the ZFS cache's memory limit, kernel values and kernel modules loaded at start |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.

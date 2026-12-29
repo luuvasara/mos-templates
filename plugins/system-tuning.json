@@ -1,0 +1,14 @@
+{
+  "name": "System Tuning",
+  "description": "System settings MOS has no page for, kept over restarts: the memory limit of the ZFS cache (ARC, zfs_arc_max), kernel values (sysctl) and kernel modules loaded at start.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-system-tuning",
+  "driver": false,
+  "settings": false,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/system-tuning.png",
+  "homepage": "https://github.com/luuvasara/mos-system-tuning",
+  "support": "https://github.com/luuvasara/mos-system-tuning/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
