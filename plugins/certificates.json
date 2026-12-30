@@ -1,0 +1,14 @@
+{
+  "name": "Certificates",
+  "description": "Use your own HTTPS certificate for the MOS web page (upload, paste, a folder that renews it, or fetched from a certificate manager such as Cert Warden), or let the server sign one with every name and address it is reached by. Checked before use; MOS's own comes back with one button.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-certificates",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-templates/main/images/certificates.png",
+  "homepage": "https://github.com/luuvasara/mos-certificates",
+  "support": "https://github.com/luuvasara/mos-certificates/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-certificates/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
