@@ -24,3 +24,38 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.
+
+## plugin-notices.json
+
+Warnings about installed plugins, read by [Server Checkup](https://github.com/luuvasara/mos-server-checkup). It only
+warns; nothing is removed, blocked or updated on anyone's server.
+
+```json
+{
+  "schema": 1,
+  "serial": 2,
+  "updated": "2026-12-30",
+  "entries": [
+    {
+      "id": "example-fault",
+      "repository": "https://git.example.org/someone/some-plugin",
+      "affected": { "upto": "2026.1201.1" },
+      "state": "vulnerable",
+      "date": "2026-12-30",
+      "reason": "What happens, in one or two sentences.",
+      "source": "https://git.example.org/someone/some-plugin/issues/1",
+      "instead": "What to do.",
+      "fixed": "2026.1202.1",
+      "when": { "docker_network": "ipvlan" }
+    }
+  ]
+}
+```
+
+- `serial` grows with every change. A list with a smaller one than a server already holds is not taken.
+- `repository`: the exact https address of one repository, no wildcards. Capitals, `.git` and a slash at the end do not matter.
+- `affected`: `{"all": true}`, or `from`, `upto` or both (included; numbers with dots).
+- `state`: `outdated`, `vulnerable` or `rogue`.
+- `fixed` and `when` may be left out. The only condition is a Docker network of kind `ipvlan` or `macvlan`.
+- `source` is a public https page that shows the fact. An entry with an unknown field is not used.
+- At most 256 KiB and 1000 entries.
