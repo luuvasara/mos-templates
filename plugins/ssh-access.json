@@ -1,0 +1,14 @@
+{
+  "name": "SSH Access",
+  "description": "SSH keys for a MOS NAS server: add and remove the keys that log in as root, and switch login with the password off.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-ssh-access",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/ssh-access.png",
+  "homepage": "https://github.com/luuvasara/mos-ssh-access",
+  "support": "https://github.com/luuvasara/mos-ssh-access/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}

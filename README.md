@@ -21,6 +21,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [Scrub and Self-Test](https://github.com/luuvasara/mos-scrub-self-test) | plugin | Scheduled ZFS scrubs and disk self-tests (SMART), one at a time, with a notification when something is wrong |
 | [Power Schedule](https://github.com/luuvasara/mos-power-schedule) | plugin | Scheduled shutdown and wake-up by the hardware clock or wake-on-LAN |
 | [Certificates](https://github.com/luuvasara/mos-certificates) | plugin | Your own HTTPS certificate for the MOS web page, or one with every name of the server |
+| [SSH Access](https://github.com/luuvasara/mos-ssh-access) | plugin | SSH keys for root, and login with the password switched off without locking yourself out |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.
