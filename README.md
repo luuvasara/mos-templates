@@ -22,6 +22,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [Power Schedule](https://github.com/luuvasara/mos-power-schedule) | plugin | Scheduled shutdown and wake-up by the hardware clock or wake-on-LAN |
 | [Certificates](https://github.com/luuvasara/mos-certificates) | plugin | Your own HTTPS certificate for the MOS web page, or one with every name of the server |
 | [SSH Access](https://github.com/luuvasara/mos-ssh-access) | plugin | SSH keys for root, and login with the password switched off without locking yourself out |
+| [Log Keeper](https://github.com/luuvasara/mos-log-keeper) | plugin | Persistent logs and remote syslog: keeps the server's logs after a reboot or crash, and can send them to a syslog server |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.

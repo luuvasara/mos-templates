@@ -1,0 +1,14 @@
+{
+  "name": "Log Keeper",
+  "description": "Keeps the server's logs after a restart or crash, on a pool or the MOS stick, and can send new lines to a syslog receiver. Both off until switched on.",
+  "category": ["Tools"],
+  "repository": "https://github.com/luuvasara/mos-log-keeper",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/images/log-keeper.png",
+  "homepage": "https://github.com/luuvasara/mos-log-keeper",
+  "support": "https://github.com/luuvasara/mos-log-keeper/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
