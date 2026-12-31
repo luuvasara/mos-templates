@@ -1,0 +1,14 @@
+{
+  "name": "QNAP Expansion",
+  "description": "QNAP TL-D1600S enclosure: which drive is in which bay, find a drive by its light, checks of the QXP card.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-qnap-expansion",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/qnap-expansion.png",
+  "homepage": "https://github.com/luuvasara/mos-qnap-expansion",
+  "support": "https://github.com/luuvasara/mos-qnap-expansion/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/README.md",
+  "architecture": ["amd64", "arm64"]
+}
