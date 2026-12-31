@@ -1,6 +1,6 @@
 {
   "name": "System Tuning",
-  "description": "System settings MOS has no page for, kept over restarts: the memory limit of the ZFS cache (ARC, zfs_arc_max), kernel values (sysctl) and kernel modules loaded at start.",
+  "description": "Caps the memory ZFS uses, and more.\n\nSystem settings MOS has no page for, kept over restarts: the memory limit of the ZFS cache (ARC, zfs_arc_max) with its present use and hit rate, kernel values (sysctl) and kernel modules loaded at start.\n\nGood for: virtual machines or containers that run short of memory, or a program that asks for a kernel value or module.\nNot needed if: nothing on your server asks for such a change. Automatic is right for most.\n\nNeeds: no container, no internet. Runs as root; every setting stays as MOS has it until you set it, and uninstall puts it back.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-system-tuning",
   "driver": false,
@@ -10,5 +10,10 @@
   "support": "https://github.com/luuvasara/mos-system-tuning/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/screenshot-1-dark.png", "caption": "See what the ZFS cache takes and cap it when virtual machines or containers run short."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/screenshot-2-dark.png", "caption": "Kernel values are set from the page, checked, and set again at every start."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-system-tuning/main/images/screenshot-3-dark.png", "caption": "A module some program asks for is loaded at every start."}
+  ]
 }

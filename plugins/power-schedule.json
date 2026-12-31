@@ -1,6 +1,6 @@
 {
   "name": "Power Schedule",
-  "description": "Switches a MOS NAS server off at set times and wakes it again by its hardware clock or wake-on-LAN, after waiting for parity checks, copies, virtual machines and sign-ins.",
+  "description": "Turns the server off and on by clock.\n\nScheduled shutdown and automatic power-on for a MOS NAS server: off at set times per weekday, on again by the hardware clock (RTC alarm) or wake-on-LAN. It waits while a parity check, scrub, copy, mover run, virtual machine, update, SSH or SMB session is going on.\n\nGood for: saving power on a server nobody uses at night.\nNot needed if: the server has to answer around the clock.\n\nNeeds: BIOS settings that allow wake-up. Waking by clock and over the network is not yet tested on real hardware. Runs as root, ordinary MOS shutdown only. Everything is off after installing.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-power-schedule",
   "driver": false,
@@ -10,5 +10,10 @@
   "support": "https://github.com/luuvasara/mos-power-schedule/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-1-dark.png", "caption": "You see when the server goes off next, and what is holding it on."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-2-dark.png", "caption": "Off and wake times are set per weekday, with a warning before the server goes off."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-3-dark.png", "caption": "It waits while something is still going on, and you choose what counts."}
+  ]
 }

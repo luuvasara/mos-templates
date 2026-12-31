@@ -1,6 +1,6 @@
 {
   "name": "Synology Hardware",
-  "description": "Synology DS2415+ NAS with DX1215 expansion unit: which disk is in which bay, bay lights, fan state and temperatures.",
+  "description": "Shows disk bays of a Synology DS2415+.\n\nExperimental, for MOS on this NAS, alone or with a DX1215 expansion unit: which disk sits where, blink a bay's light to find the tray, DX1215 fan state and board temperatures. Carries the kernel driver these need (synology_dx).\n\nGood for: owners of this model who run MOS on it.\nNot needed if: you have any other machine; it then does nothing. It does not regulate fans.\n\nNeeds: no container, no internet. Runs as root, loads a kernel module and switches the bay lights on; they can be switched off.",
   "category": [
     "Utilities"
   ],
@@ -14,5 +14,9 @@
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-synology-hardware/main/README.md",
   "architecture": [
     "amd64"
+  ],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-synology-hardware/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-synology-hardware/main/images/screenshot-1-dark.png", "caption": "You see which disk sits in which bay."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-synology-hardware/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-synology-hardware/main/images/screenshot-2-dark.png", "caption": "With a DX1215, its bays and fan state are shown too."}
   ]
 }

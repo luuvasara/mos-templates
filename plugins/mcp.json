@@ -1,6 +1,6 @@
 {
   "name": "MCP Server",
-  "description": "MCP server: lets an LLM or AI assistant of your choice ask MOS what is going on. Read only, off until you turn it on.",
+  "description": "Lets an AI assistant check on MOS.\n\nMCP server (Model Context Protocol): an LLM or AI assistant of your choice can ask your NAS what is going on, ex. free space, disk health, containers, logs, notifications. Read only, nine tools, each can be switched off.\n\nGood for: asking about your server in plain words from LM Studio, Home Assistant or another MCP client.\nNot needed if: you use no AI assistant, or want one that changes things. This cannot.\n\nNeeds: a read-only MOS API token and a port on your network (plain HTTP, never forward it to the internet). Off until you switch it on. With a cloud model, what the tools return goes to that provider.",
   "category": ["AI", "System"],
   "repository": "https://github.com/luuvasara/mos-mcp",
   "driver": false,
@@ -10,5 +10,10 @@
   "support": "https://github.com/luuvasara/mos-mcp/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-1-dark.png", "caption": "You choose which read-only tools are offered."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-2-dark.png", "caption": "Every call is logged with who asked for what."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-3-dark.png", "caption": "Off until you switch it on; each AI client gets its own token and can be revoked."}
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Feature Preview",
-  "description": "Feature preview for MOS: our proposed changes, before they are merged, on a released MOS 0.6.4. Early fixes and features, one switch, off by default.",
+  "description": "Try proposed MOS changes early.\n\nA feature preview on a released MOS 0.6.4, before anything is merged: fixes and features for the NonRAID parity array, pools, SnapRAID and UPS, help texts and forms, behind one switch. All on or all off. Not made or endorsed by MOS.\n\nGood for: testing the changes and reporting what breaks, on a server you can restart and whose boot stick you can reach.\nNot needed if: you want MOS as released, or this is a server you cannot afford to have trouble with.\n\nNeeds: exactly MOS 0.6.4 on amd64. It replaces files of the running MOS, as root. Off after installing; switching off puts the files back, but not what was saved or done to disks meanwhile.",
   "category": [
     "Utilities"
   ],
@@ -14,5 +14,8 @@
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-feature-preview/main/README.md",
   "architecture": [
     "amd64"
+  ],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-feature-preview/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-feature-preview/main/images/screenshot-1-dark.png", "caption": "Off after installing, and the page says what switching back does not undo before you switch on."}
   ]
 }

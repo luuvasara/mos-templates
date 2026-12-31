@@ -1,6 +1,6 @@
 {
   "name": "Apprise Notifications",
-  "description": "Sends MOS notifications (alerts) to Telegram, email, ntfy, Discord, Signal and more than a hundred other services with Apprise. Works without Docker and without the array.",
+  "description": "Sends MOS alerts to your phone or chat.\n\nWith the Apprise library, every MOS notification (alert, warning, news) can go to Telegram, email, ntfy, Discord, Signal, Matrix, Home Assistant and more than a hundred other services. You choose which levels each destination gets and can test it from the page.\n\nGood for: a service MOS's own notification providers do not have, or one provider per kind of message.\nNot needed if: MOS's notifications page already reaches you the way you want.\n\nNeeds: no Docker and no array. It opens no port, leaves MOS's own providers as they are and sends nothing until you add a destination. Secrets are stored unencrypted on the MOS stick.",
   "category": ["Utilities", "System"],
   "repository": "https://github.com/luuvasara/mos-apprise",
   "driver": false,
@@ -10,5 +10,9 @@
   "support": "https://github.com/luuvasara/mos-apprise/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-apprise/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-apprise/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-apprise/main/images/screenshot-1-dark.png", "caption": "Each place gets only the levels you give it, and a failed send says why."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-apprise/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-apprise/main/images/screenshot-2-dark.png", "caption": "Each field says where its value is found; secrets are not shown again after saving."}
+  ]
 }

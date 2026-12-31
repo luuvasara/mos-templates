@@ -1,6 +1,6 @@
 {
   "name": "Log Keeper",
-  "description": "Keeps the server's logs after a restart or crash, on a pool or the MOS stick, and can send new lines to a syslog receiver. Both off until switched on.",
+  "description": "Keeps your logs after a restart.\n\nMOS keeps its logs in memory, so a crash, power cut or restart loses them. This keeps a copy of the syslog and other logs for each start, on a pool or the MOS stick, and can send new lines to a syslog server on another machine (remote syslog).\n\nGood for: finding out why the server crashed or restarted.\nNot needed if: another machine already collects your logs, or you never need them after a restart.\n\nNeeds: no container. Runs as root, both parts off until you switch them on. Writing wears a stick and can keep a disk awake; sending is unencrypted. Kept logs stay when you uninstall.",
   "category": ["Tools"],
   "repository": "https://github.com/luuvasara/mos-log-keeper",
   "driver": false,
@@ -10,5 +10,9 @@
   "support": "https://github.com/luuvasara/mos-log-keeper/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/images/screenshot-1-dark.png", "caption": "After a crash you can still read the logs of the start before it."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-log-keeper/main/images/screenshot-2-dark.png", "caption": "Keep them on a pool, or send them to another machine as they happen."}
+  ]
 }

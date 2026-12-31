@@ -1,6 +1,6 @@
 {
   "name": "Server Checkup",
-  "description": "Alerts for MOS through its own notifications: failing disks (SMART, NVMe), degraded or missing ZFS and Btrfs pools, stopped or unhealthy containers, failed cron jobs, stopped UPS monitoring, and a nearly full boot stick or memory. Also points out settings that cause trouble later, ex. a certificate about to end, container logs without a size limit or SSH with a password only, and changes nothing. Says when things are well again. For NAS and homelab server monitoring.",
+  "description": "Tells you when disks, pools or apps fail.\n\nHealth monitoring and alerts for a NAS or homelab server, sent as MOS notifications: disks (SMART, NVMe), ZFS and Btrfs pools, Docker containers, cron jobs, UPS monitoring, a full boot stick or memory, and installed plugins with a known problem. It also points out settings that cause trouble later, ex. a certificate about to end, and says when things are well again.\n\nGood for: hearing about a failure without opening the server's pages.\nNot needed if: MOS's own warnings about disk temperature, rising SMART counts and full pools are enough for you.\n\nNeeds: no container. Runs as root, every 10 minutes. It changes, repairs and restarts nothing and wakes no sleeping disk. Once a day it downloads two lists of plugin warnings from GitHub; each can be switched off.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-server-checkup",
   "driver": false,
@@ -10,5 +10,10 @@
   "support": "https://github.com/luuvasara/mos-server-checkup/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/screenshot-1-dark.png", "caption": "Every finding says what happened, why it matters and what to do."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/screenshot-2-dark.png", "caption": "You see which problems are still open and which solved themselves."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-server-checkup/main/images/screenshot-3-dark.png", "caption": "Each check can be switched off; the text beside it says what it watches."}
+  ]
 }

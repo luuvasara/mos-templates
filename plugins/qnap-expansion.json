@@ -1,6 +1,6 @@
 {
   "name": "QNAP Expansion",
-  "description": "QNAP TL-D1600S enclosure: which drive is in which bay, find a drive by its light, checks of the QXP card.",
+  "description": "Shows disk bays of a QNAP TL-D1600S.\n\nFor this enclosure on its QXP-1600eS card: which drive sits where, find a drive by flashing its activity light, and checks of the card, its PCIe links and the drive links. No driver from QNAP.\n\nGood for: owners of exactly this enclosure and card who want to pull the right disk.\nNot needed if: you have another enclosure or card. Other QXP cards are named but no bay is guessed, the older Marvell card is not supported, and fans and drive lights cannot be controlled.\n\nNeeds: no container, no internet. Runs as root and only reads; sleeping drives are not woken.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-qnap-expansion",
   "driver": false,
@@ -10,5 +10,10 @@
   "support": "https://github.com/luuvasara/mos-qnap-expansion/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/screenshot-1-dark.png", "caption": "You see which disk sits in which bay before you pull one."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/screenshot-2-dark.png", "caption": "Each bay is listed with its drive, pool and temperature, and Locate flashes its light."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-qnap-expansion/main/images/screenshot-3-dark.png", "caption": "A link that runs narrow or slow is named, with what to check."}
+  ]
 }

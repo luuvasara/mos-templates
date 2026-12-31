@@ -1,6 +1,6 @@
 {
   "name": "SSH Access",
-  "description": "SSH keys for a MOS NAS server: add and remove the keys that log in as root, and switch login with the password off.",
+  "description": "Adds SSH keys and ends password login.\n\nPublic keys that may log in as root are added and removed on a page; you also the server's host key fingerprints, and can switch login with the password off. The switch works only when the running SSH server says a key would get in.\n\nGood for: securing SSH without locking yourself out.\nNot needed if: SSH is switched off on your server. It adds no user accounts and does not switch SSH on or off; MOS does that.\n\nNeeds: no container, no internet. Runs as root and writes its own SSH server settings file.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-ssh-access",
   "driver": false,
@@ -10,5 +10,9 @@
   "support": "https://github.com/luuvasara/mos-ssh-access/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-1-dark.png", "caption": "Add keys and switch password login off without locking yourself out."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-2-dark.png", "caption": "The host fingerprints are shown, so the first connection can be checked."}
+  ]
 }

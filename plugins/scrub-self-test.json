@@ -1,6 +1,6 @@
 {
   "name": "Scrub and Self-Test",
-  "description": "Scheduled ZFS scrubs and disk self-tests (short and long) on MOS, one at a time, with a MOS notification when something is wrong. Reads the results of ZFS and Btrfs scrubs and of drive self-tests; a scrub or test that was stopped is never reported as a success. Sleeping disks are left asleep unless you choose otherwise. For NAS and homelab server maintenance.",
+  "description": "Checks pools and disks on a schedule.\n\nScheduled ZFS scrubs and disk self-tests (short and long), one at a time, with a MOS notification when something is wrong. Reads the results of ZFS and Btrfs scrubs and drive self-tests; a stopped run is never shown as a success.\n\nGood for: finding damaged data and failing drives while a good copy still exists.\nNot needed if: you already schedule scrubs and self-tests yourself. Btrfs scrubs are scheduled on MOS's Pools page; here their results are only read.\n\nNeeds: no container. Runs as root; sleeping disks are left asleep unless you choose otherwise. Off until you save the page.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-scrub-self-test",
   "driver": false,
@@ -10,5 +10,10 @@
   "support": "https://github.com/luuvasara/mos-scrub-self-test/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/screenshot-1-dark.png", "caption": "The last result of every pool and disk in one place, with what to do when something is wrong."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/screenshot-2-dark.png", "caption": "Short and long self-tests can be started per disk; sleeping disks are left asleep."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-scrub-self-test/main/images/screenshot-3-dark.png", "caption": "Scrubs and tests run at night on the schedule you set, one at a time."}
+  ]
 }

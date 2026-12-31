@@ -1,6 +1,6 @@
 {
   "name": "Disk Health",
-  "description": "Keeps the SMART history of your disks on MOS: what grows, what stays still and what you have acknowledged, with a note and date. Graphs per disk for reallocated, pending and uncorrectable sectors, cable errors and NVMe wear, an optional weekly summary and import from Scrutiny. For NAS and homelab disk health monitoring.",
+  "description": "Shows if a disk's errors are growing.\n\nKeeps the history of the disk health counters (SMART) over restarts: what is new, what is growing, what has stayed the same and since when, and what you have acknowledged, with a note and a date. A graph per disk for reallocated, pending and uncorrectable sectors, cable errors and NVMe wear.\n\nGood for: deciding whether to replace a NAS disk or only watch it.\nNot needed if: you only want to be told that something is wrong. MOS's own SMART monitoring, or the Server Checkup plugin, does that.\n\nNeeds: MOS's SMART monitoring; no container. Runs as root, reads once an hour and wakes no sleeping disk. Notifications are off until you switch them on. It contacts another machine only if you give it a Scrutiny server to import from.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-disk-health",
   "driver": false,
@@ -10,5 +10,9 @@
   "support": "https://github.com/luuvasara/mos-disk-health/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-disk-health/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-disk-health/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-disk-health/main/images/screenshot-1-dark.png", "caption": "Open a disk to see since when each counter has been rising."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-disk-health/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-disk-health/main/images/screenshot-2-dark.png", "caption": "One line per disk says whether its errors are growing, unchanged or acknowledged."}
+  ]
 }

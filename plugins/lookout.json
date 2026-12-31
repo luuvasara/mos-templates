@@ -1,6 +1,6 @@
 {
   "name": "Lookout",
-  "description": "Log checker for MOS: finds known errors in the logs (syslog, Docker, libvirt, API, SnapRAID) and says what each means, what to check and which are harmless. For troubleshooting a NAS or homelab server.",
+  "description": "Explains the errors in your logs.\n\nLog checker for troubleshooting a NAS or homelab server: reads syslog, Docker, libvirt, MOS API, SnapRAID, Samba and nginx logs, finds known errors and says for each what it means, what to check, how sure that is and whether it is harmless.\n\nGood for: not having to search the web for every frightening log line.\nNot needed if: you want alerts for failing disks, pools and apps (that is the Server Checkup plugin) or to keep logs over restarts (the Log Keeper plugin).\n\nNeeds: no container, no internet. Runs as root, checks once a minute, changes nothing and sends no log line anywhere. Notifications are off until you switch them on.",
   "category": [
     "Utilities"
   ],
@@ -15,5 +15,9 @@
   "architecture": [
     "amd64",
     "arm64"
+  ],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-lookout/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-lookout/main/images/screenshot-1-dark.png", "caption": "Each finding says in plain words what the log line means and what to check."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-lookout/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-lookout/main/images/screenshot-2-dark.png", "caption": "The whole list of known errors can be searched."}
   ]
 }

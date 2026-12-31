@@ -1,6 +1,6 @@
 {
   "name": "Mover",
-  "description": "Mover for NAS pools on MOS: moves folders from one storage pool to another, ex. from a fast cache pool to a slower one, by schedule or by hand.",
+  "description": "Moves files from an SSD pool to the big disks.\n\nA mover for NAS storage pools: chosen folders go from one pool to another, ex. from a fast cache pool to a pool of hard disks, by schedule or by hand. The plan is shown first. Optional per folder: keep newer files, start above a fill level and stop at a lower one.\n\nGood for: new files landing on an SSD pool that should later rest on the large disks.\nNot needed if: you have one pool only. Do not use it for the folders of Docker, LXC or virtual machines: it does not stop them.\n\nNeeds: no container, no internet. Runs as root and moves your files: a source is removed only after its copy was read back and matched, and nothing on the target is overwritten. Nothing moves until you add a move.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-mover",
   "driver": false,
@@ -10,5 +10,9 @@
   "support": "https://github.com/luuvasara/mos-mover/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-mover/main/README.md",
-  "architecture": ["amd64", "arm64"]
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mover/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mover/main/images/screenshot-1-dark.png", "caption": "The plan shows what would move, and why something stays, before anything moves."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mover/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mover/main/images/screenshot-2-dark.png", "caption": "A move is one folder from one pool to another, with limits for age and fill level."}
+  ]
 }
