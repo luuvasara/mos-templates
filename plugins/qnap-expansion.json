@@ -1,6 +1,6 @@
 {
   "name": "QNAP Expansion",
-  "description": "Shows disk bays of a QNAP TL-D1600S.\n\nFor this enclosure on its QXP-1600eS card: which drive sits where, find a drive by flashing its activity light, and checks of the card, its PCIe links and the drive links. No driver from QNAP.\n\nGood for: owners of exactly this enclosure and card who want to pull the right disk.\nNot needed if: you have another enclosure or card. Other QXP cards are named but no bay is guessed, the older Marvell card is not supported, and fans and drive lights cannot be controlled.\n\nNeeds: no container, no internet. Runs as root and only reads; sleeping drives are not woken.",
+  "description": "Shows disk bays of a QNAP TL-D1600S.\n\nFor this enclosure on its QXP-1600eS card: which drive sits where, find a drive by flashing its activity light, and checks of the card, its PCIe links and the drive links. No driver from QNAP.\n\nGood for: owners of exactly this enclosure and card who want to pull the right disk.\nNot needed if: you have another enclosure or card. Other QXP cards are named but no bay is guessed, the older Marvell card is not supported, and fans and drive lights cannot be controlled.\nThe bay badges on MOS's own pages need our MOS version, not released MOS.\n\nNeeds: no container, no internet. Runs as root and only reads; sleeping drives are not woken.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-qnap-expansion",
   "driver": false,
