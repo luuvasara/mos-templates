@@ -1,0 +1,32 @@
+{
+  "name": "LAN Bridge",
+  "description": "Server and containers reach each other on your LAN\n\nMakes Docker's network br0 a bridge network on MOS's own bridge br0, so the server and the containers on your home network can talk to each other, and keeps it so after restarts.\n\nPick it when something on the server has to reach a container that has its own address (ex. a reverse proxy on the server), or the other way round.\n\nNot for you if nothing on the server needs to reach those containers, if the server is on WiFi, a bond or a VLAN, or if your MOS already does this by itself (the plugin then steps aside).",
+  "category": [
+    "Network",
+    "Utilities"
+  ],
+  "repository": "https://github.com/luuvasara/mos-lan-bridge",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-lan-bridge/main/images/lan-bridge.png",
+  "homepage": "https://github.com/luuvasara/mos-lan-bridge",
+  "support": "https://github.com/luuvasara/mos-lan-bridge/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-lan-bridge/main/README.md",
+  "architecture": [
+    "amd64",
+    "arm64"
+  ],
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-lan-bridge/main/images/screenshot-1.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-lan-bridge/main/images/screenshot-1-dark.png",
+      "caption": "The network, each container and VM on it, and whether the server reaches them."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-lan-bridge/main/images/screenshot-2.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-lan-bridge/main/images/screenshot-2-dark.png",
+      "caption": "Before anything moves: the list of containers with their addresses."
+    }
+  ]
+}

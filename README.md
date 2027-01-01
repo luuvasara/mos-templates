@@ -28,6 +28,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [QNAP Expansion](https://github.com/luuvasara/mos-qnap-expansion) | plugin | For a QNAP TL-D1600S enclosure: which drive is in which bay, and checks of the card and its links |
 | [App Finder](https://github.com/luuvasara/mos-app-finder) | plugin | Finds an app in any known list, not only the ones on, and switches that list on after a question |
 | [Pool Guard](https://github.com/luuvasara/mos-pool-guard) | plugin | Keeps writes out of the folder of a missing pool, and warns with the apps that use it |
+| [LAN Bridge](https://github.com/luuvasara/mos-lan-bridge) | plugin | Lets the server and its containers on br0 reach each other, on a bridge network on br0 |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.
