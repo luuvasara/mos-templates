@@ -12,7 +12,7 @@
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/README.md",
   "architecture": ["amd64", "arm64"],
   "screenshots": [
-    {"url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-1-dark.png", "caption": "Add keys and switch password login off without locking yourself out."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-1-dark.png", "caption": "See which keys can log in, and switch password login off without locking yourself out."},
     {"url": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-ssh-access/main/images/screenshot-2-dark.png", "caption": "The host fingerprints are shown, so the first connection can be checked."}
   ]
 }

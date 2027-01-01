@@ -13,7 +13,7 @@
   "architecture": ["amd64", "arm64"],
   "screenshots": [
     {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-1-dark.png", "caption": "You see when the server goes off next, and what is holding it on."},
-    {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-2-dark.png", "caption": "Off and wake times are set per weekday, with a warning before the server goes off."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-2-dark.png", "caption": "Off and wake times are set for each weekday."},
     {"url": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-power-schedule/main/images/screenshot-3-dark.png", "caption": "It waits while something is still going on, and you choose what counts."}
   ]
 }

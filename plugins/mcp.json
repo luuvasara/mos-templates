@@ -14,6 +14,6 @@
   "screenshots": [
     {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-1-dark.png", "caption": "You choose which read-only tools are offered."},
     {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-2-dark.png", "caption": "Every call is logged with who asked for what."},
-    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-3-dark.png", "caption": "Off until you switch it on; each AI client gets its own token and can be revoked."}
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-3.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-mcp/main/images/screenshot-3-dark.png", "caption": "Off until you switch it on; you choose the address and port it listens on."}
   ]
 }
