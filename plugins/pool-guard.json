@@ -1,0 +1,31 @@
+{
+  "name": "Pool Guard",
+  "description": "Keeps writes out of the folder of a missing pool.\n\nA pool that is not mounted leaves an empty folder under /mnt, and on MOS that folder is in memory. Pool Guard closes it, so containers, VMs and programs cannot write there, warns with the names of the apps that use the pool, and shows the state of every pool. Mounting is not affected.\n\nPick it when apps keep data on pools that can be missing or get unmounted, ex. a removable or unreliable disk. Not for: stopping or delaying the start of apps (it only closes folders and warns), ZFS pools outside MOS's pool list, or a server with no storage pools.",
+  "category": [
+    "Utilities"
+  ],
+  "repository": "https://github.com/luuvasara/mos-pool-guard",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-pool-guard/main/images/pool-guard.png",
+  "homepage": "https://github.com/luuvasara/mos-pool-guard",
+  "support": "https://github.com/luuvasara/mos-pool-guard/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-pool-guard/main/README.md",
+  "architecture": [
+    "amd64",
+    "arm64"
+  ],
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-pool-guard/main/images/screenshot-1.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-pool-guard/main/images/screenshot-1-dark.png",
+      "caption": "Every pool, whether its folder is closed, and what uses it"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-pool-guard/main/images/screenshot-2.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-pool-guard/main/images/screenshot-2-dark.png",
+      "caption": "One pool: the apps that use it, with their paths"
+    }
+  ]
+}
