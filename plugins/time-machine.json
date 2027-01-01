@@ -1,0 +1,18 @@
+{
+  "name": "Time Machine",
+  "description": "Test version: backs up Macs to a share on this server.\n\nShares for Apple's Time Machine over the network (Samba), with a size limit, a sign-in and announcement to Macs, and a list of the backups found.\n\nGood for: keeping Mac backups on your own server.\nNot needed if: you have no Mac.\n\nNeeds: a pool for the share. Runs as root and adds lines to Samba's settings. Not yet tried with a Mac: keep your present backup, and please report how it went.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-time-machine",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-time-machine/main/images/time-machine.png",
+  "homepage": "https://github.com/luuvasara/mos-time-machine",
+  "support": "https://github.com/luuvasara/mos-time-machine/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-time-machine/main/README.md",
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-time-machine/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-time-machine/main/images/screenshot-1-dark.png", "caption": "Each share says whether a Mac can use it, and what is missing if not."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-time-machine/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-time-machine/main/images/screenshot-2-dark.png", "caption": "Adding a destination: a new share on a pool, with a size limit."}
+  ]
+}
