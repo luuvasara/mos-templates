@@ -1,0 +1,36 @@
+{
+  "name": "History",
+  "description": "Graphs of temperatures, load, UPS and pools over time.\n\nKeeps the readings of the server (processor, memory, network, temperatures, voltages, fans, UPS values, pool use) and draws them over 1 hour to 30 days, with gaps shown as gaps, on its page and on a Dashboard card. Saving does not wake a disk that says it sleeps. Kept in memory, or saved to a pool folder you choose.\n\nPick it when you want to see what a value did last night or last week without running a database or a monitoring stack.\n\nNot for you when you want alerts (Server Checkup), history longer than 30 days, disk temperatures, or one view of several servers.",
+  "category": [
+    "Utilities"
+  ],
+  "repository": "https://github.com/luuvasara/mos-history",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/history.png",
+  "homepage": "https://github.com/luuvasara/mos-history",
+  "support": "https://github.com/luuvasara/mos-history/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-history/main/README.md",
+  "architecture": [
+    "amd64",
+    "arm64"
+  ],
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/screenshot-1.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/screenshot-1-dark.png",
+      "caption": "A day of readings, with limits and gaps"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/screenshot-2.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/screenshot-2-dark.png",
+      "caption": "The card on the Dashboard"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/screenshot-3.png",
+      "dark": "https://raw.githubusercontent.com/luuvasara/mos-history/main/images/screenshot-3-dark.png",
+      "caption": "Where the history is kept and what the card shows"
+    }
+  ]
+}
