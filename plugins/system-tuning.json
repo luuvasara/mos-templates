@@ -1,6 +1,6 @@
 {
   "name": "System Tuning",
-  "description": "Caps the memory ZFS uses, and more.\n\nSystem settings MOS has no page for, kept over restarts: the memory limit of the ZFS cache (ARC, zfs_arc_max) with its present use and hit rate, kernel values (sysctl) and kernel modules loaded at start.\n\nGood for: virtual machines or containers that run short of memory, or a program that asks for a kernel value or module.\nNot needed if: nothing on your server asks for such a change. Automatic is right for most.\n\nNeeds: no container, no internet. Runs as root; every setting stays as MOS has it until you set it, and uninstall puts it back.",
+  "description": "Caps the memory ZFS uses, and more.\n\nWhy: ZFS may use most of the memory for its cache, which virtual machines and containers also want. Without a page for it, you write files on the boot stick by hand.\n\nSystem settings MOS has no page for, kept over restarts: the memory limit of the ZFS cache (ARC, zfs_arc_max) with its present use and hit rate, kernel values (sysctl) and kernel modules loaded at start.\n\nGood for: virtual machines or containers that run short of memory, or a program that asks for a kernel value or module.\nNot needed if: nothing on your server asks for such a change. Automatic is right for most.\n\nNeeds: no container, no internet. Runs as root; every setting stays as MOS has it until you set it, and uninstall puts it back.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-system-tuning",
   "driver": false,

@@ -1,6 +1,6 @@
 {
   "name": "App Finder",
-  "description": "Find an app in any known list, not only the ones on.\n\nSearches the apps of all template lists (repositories) that mos-official.net knows: Docker apps, compose stacks and plugins. Says whether an app is in a list you have on, finds which list has it otherwise, and switches that list on after a question. Contacts nothing until you search.\n\nPick it when the MOS Hub does not show an app you have heard of.\n\nNot for you when your own lists have all you want, when the server has no internet, or when you want apps installed for you: installing stays in the MOS Hub, and nobody checks what a list contains.",
+  "description": "Find an app in any known list, not only the ones on.\n\nWhy: the hub search looks only in the lists you switched on. An app in any other list does not show up, and nothing says that it exists elsewhere.\n\nSearches the apps of all template lists (repositories) that mos-official.net knows: Docker apps, compose stacks and plugins. Says whether an app is in a list you have on, finds which list has it otherwise, and switches that list on after a question. Contacts nothing until you search.\n\nPick it when the MOS Hub does not show an app you have heard of.\n\nNot for you when your own lists have all you want, when the server has no internet, or when you want apps installed for you: installing stays in the MOS Hub, and nobody checks what a list contains.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-app-finder",
   "driver": false,

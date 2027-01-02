@@ -1,6 +1,6 @@
 {
   "name": "Time Machine",
-  "description": "Test version: backs up Macs to a share on this server.\n\nShares for Apple's Time Machine over the network (Samba), with a size limit, a sign-in and announcement to Macs, and a list of the backups found.\n\nGood for: keeping Mac backups on your own server.\nNot needed if: you have no Mac.\n\nNeeds: a pool for the share. Runs as root and adds lines to Samba's settings. Not yet tried with a Mac: keep your present backup, and please report how it went.",
+  "description": "Test version: backs up Macs to a share on this server.\n\nWhy: MOS can make a Samba share, but does not offer it to Macs as a Time Machine disk, so a Mac needs its own USB disk even though the server has the space.\n\nShares for Apple's Time Machine over the network (Samba), with a size limit, a sign-in and announcement to Macs, and a list of the backups found.\n\nGood for: keeping Mac backups on your own server.\nNot needed if: you have no Mac.\n\nNeeds: a pool for the share. Runs as root and adds lines to Samba's settings. Not yet tried with a Mac: keep your present backup, and please report how it went.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-time-machine",
   "driver": false,

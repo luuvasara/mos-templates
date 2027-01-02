@@ -1,6 +1,6 @@
 {
   "name": "LAN Bridge",
-  "description": "Server and containers reach each other on your LAN\n\nMakes Docker's network br0 a bridge network on MOS's own bridge br0, so the server and the containers on your home network can talk to each other, and keeps it so after restarts.\n\nPick it when something on the server has to reach a container that has its own address (ex. a reverse proxy on the server), or the other way round.\n\nNot for you if nothing on the server needs to reach those containers, if the server is on WiFi, a bond or a VLAN, or if your MOS already does this by itself (the plugin then steps aside).",
+  "description": "Server and containers reach each other on your LAN\n\nWhy: on MOS's usual network for containers with their own address, the server and those containers do not reach each other, although other devices reach both.\n\nMakes Docker's network br0 a bridge network on MOS's own bridge br0, so the server and the containers on your home network can talk to each other, and keeps it so after restarts.\n\nPick it when something on the server has to reach a container that has its own address (ex. a reverse proxy on the server), or the other way round.\n\nNot for you if nothing on the server needs to reach those containers, if the server is on WiFi, a bond or a VLAN, or if your MOS already does this by itself (the plugin then steps aside).",
   "category": [
     "Network",
     "Utilities"

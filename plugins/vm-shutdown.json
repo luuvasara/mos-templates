@@ -1,6 +1,6 @@
 {
   "name": "VM Shutdown",
-  "description": "Asks your virtual machines to shut down before the server does\n\nWhen the server is switched off or restarted, every running virtual machine gets a shutdown request, and the server waits for them, by default up to 60 seconds for all together. The page shows which machines are likely to answer and how the last time went for each.\n\nPick it when you run virtual machines. Not needed without them, or on a MOS that already asks them itself: the plugin then does nothing. It cannot help at a power failure without a UPS, at a forced power-off or with \"poweroff -f\".",
+  "description": "Asks your virtual machines to shut down before the server does\n\nWhy: MOS 0.6.4 does not ask running machines to shut down when the server goes off or restarts. They are cut off as if the plug was pulled, and unsaved data is lost.\n\nWhen the server is switched off or restarted, every running virtual machine gets a shutdown request, and the server waits for them, by default up to 60 seconds for all together. The page shows which machines are likely to answer and how the last time went for each.\n\nPick it when you run virtual machines. Not needed without them, or on a MOS that already asks them itself: the plugin then does nothing. It cannot help at a power failure without a UPS, at a forced power-off or with \"poweroff -f\".",
   "category": ["Virtualization", "Utilities"],
   "repository": "https://github.com/luuvasara/mos-vm-shutdown",
   "driver": false,

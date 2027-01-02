@@ -1,6 +1,6 @@
 {
   "name": "Synology Hardware",
-  "description": "Shows disk bays of a Synology DS2415+.\n\nExperimental, for MOS on this NAS, alone or with a DX1215 expansion unit: which disk sits where, blink a bay's light to find the tray, DX1215 fan state and board temperatures. Carries the kernel driver these need (synology_dx).\n\nGood for: owners of this model who run MOS on it.\nNot needed if: you have any other machine; it then does nothing. It does not regulate fans.\nThe bay badges on MOS's own pages need our MOS version, not released MOS.\n\nNeeds: no container, no internet. Runs as root, loads a kernel module and switches the bay lights on; they can be switched off.",
+  "description": "Shows disk bays of a Synology DS2415+.\n\nWhy: MOS lists disks by device name and does not say which bay one is in, and the bay lights stay dark without a driver. When a disk has failed, pulling the wrong one takes out a healthy disk.\n\nExperimental, for MOS on this NAS, alone or with a DX1215 expansion unit: which disk sits where, blink a bay's light to find the tray, DX1215 fan state and board temperatures. Carries the kernel driver these need (synology_dx).\n\nGood for: owners of this model who run MOS on it.\nNot needed if: you have any other machine; it then does nothing. It does not regulate fans.\nThe bay badges on MOS's own pages need our MOS version, not released MOS.\n\nNeeds: no container, no internet. Runs as root, loads a kernel module and switches the bay lights on; they can be switched off.",
   "category": [
     "Utilities"
   ],

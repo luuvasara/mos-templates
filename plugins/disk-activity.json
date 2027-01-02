@@ -1,6 +1,6 @@
 {
   "name": "Disk Activity",
-  "description": "Shows what keeps a disk awake.\n\nDisk activity on a NAS: which Docker or LXC container, virtual machine or program used which file on which disk, and when. SMB and NFS access is shown too.\n\nGood for: finding out why a hard disk does not spin down.\nNot needed if: your disks never sleep and you do not care who reads them. It does not put disks to sleep itself.\n\nNeeds: no container, no internet. Runs as root and watches from the moment it is installed; it only listens to the Linux kernel and reads no disk itself. File names are kept in memory and shown to the administrator only.",
+  "description": "Shows what keeps a disk awake.\n\nWhy: MOS spins disks down, but does not show which program woke one. Finding out means stopping containers one by one and waiting.\n\nDisk activity on a NAS: which Docker or LXC container, virtual machine or program used which file on which disk, and when. SMB and NFS access is shown too.\n\nGood for: finding out why a hard disk does not spin down.\nNot needed if: your disks never sleep and you do not care who reads them. It does not put disks to sleep itself.\n\nNeeds: no container, no internet. Runs as root and watches from the moment it is installed; it only listens to the Linux kernel and reads no disk itself. File names are kept in memory and shown to the administrator only.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-disk-activity",
   "driver": false,

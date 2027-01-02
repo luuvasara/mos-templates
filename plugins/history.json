@@ -1,6 +1,6 @@
 {
   "name": "History",
-  "description": "Graphs of temperatures, load, UPS and pools over time.\n\nKeeps the readings of the server (processor, memory, network, temperatures, voltages, fans, UPS values, pool use) and draws them over 1 hour to 30 days, with gaps shown as gaps, on its page and on a Dashboard card. Saving does not wake a disk that says it sleeps. Kept in memory, or saved to a pool folder you choose.\n\nPick it when you want to see what a value did last night or last week without running a database or a monitoring stack.\n\nNot for you when you want alerts (Server Checkup), history longer than 30 days, disk temperatures, or one view of several servers.",
+  "description": "Graphs of temperatures, load, UPS and pools over time.\n\nWhy: MOS shows live values only. If the server ran hot last night, there is nothing to look at in the morning.\n\nKeeps the readings of the server (processor, memory, network, temperatures, voltages, fans, UPS values, pool use) and draws them over 1 hour to 30 days, with gaps shown as gaps, on its page and on a Dashboard card. Saving does not wake a disk that says it sleeps. Kept in memory, or saved to a pool folder you choose.\n\nPick it when you want to see what a value did last night or last week without running a database or a monitoring stack.\n\nNot for you when you want alerts (Server Checkup), history longer than 30 days, disk temperatures, or one view of several servers.",
   "category": [
     "Utilities"
   ],

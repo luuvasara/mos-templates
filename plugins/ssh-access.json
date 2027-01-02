@@ -1,6 +1,6 @@
 {
   "name": "SSH Access",
-  "description": "Adds SSH keys and ends password login.\n\nPublic keys that may log in as root are added and removed on a page; you also the server's host key fingerprints, and can switch login with the password off. The switch works only when the running SSH server says a key would get in.\n\nGood for: securing SSH without locking yourself out.\nNot needed if: SSH is switched off on your server. It adds no user accounts and does not switch SSH on or off; MOS does that.\n\nNeeds: no container, no internet. Runs as root and writes its own SSH server settings file.",
+  "description": "Adds SSH keys and ends password login.\n\nWhy: a key cannot be guessed the way a password can, but MOS has no page for keys, and switching the password off by hand can lock you out.\n\nPublic keys that may log in as root are added and removed on a page; you also see the server's host key fingerprints, and can switch login with the password off. The switch works only when the running SSH server says a key would get in.\n\nGood for: securing SSH without locking yourself out.\nNot needed if: SSH is switched off on your server. It adds no user accounts and does not switch SSH on or off; MOS does that.\n\nNeeds: no container, no internet. Runs as root and writes its own SSH server settings file.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-ssh-access",
   "driver": false,
