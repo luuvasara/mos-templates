@@ -1,0 +1,18 @@
+{
+  "name": "VM Shutdown",
+  "description": "Asks your virtual machines to shut down before the server does\n\nWhen the server is switched off or restarted, every running virtual machine gets a shutdown request, and the server waits for them, by default up to 60 seconds for all together. The page shows which machines are likely to answer and how the last time went for each.\n\nPick it when you run virtual machines. Not needed without them, or on a MOS that already asks them itself: the plugin then does nothing. It cannot help at a power failure without a UPS, at a forced power-off or with \"poweroff -f\".",
+  "category": ["Virtualization", "Utilities"],
+  "repository": "https://github.com/luuvasara/mos-vm-shutdown",
+  "driver": false,
+  "settings": true,
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-vm-shutdown/main/images/vm-shutdown.png",
+  "homepage": "https://github.com/luuvasara/mos-vm-shutdown",
+  "support": "https://github.com/luuvasara/mos-vm-shutdown/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-vm-shutdown/main/README.md",
+  "architecture": ["amd64", "arm64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-shutdown/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-shutdown/main/images/screenshot-1-dark.png", "caption": "Running machines and whether each is likely to answer"},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-shutdown/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-shutdown/main/images/screenshot-2-dark.png", "caption": "How the last switch-off went, and the settings"}
+  ]
+}
