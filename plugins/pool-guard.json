@@ -1,6 +1,6 @@
 {
   "name": "Pool Guard",
-  "description": "Keeps writes out of the folder of a missing pool.\n\nWhy: when a pool is not mounted, its folder under /mnt is in memory. What an app writes there fills memory and is gone at the next restart.\n\nPool Guard closes the folder of a pool that is not mounted, so containers, VMs and programs cannot write there, warns with the names of the apps that use the pool, and shows the state of every pool. Mounting is not affected.\n\nPick it when apps keep data on pools that can be missing or get unmounted, ex. a removable or unreliable disk. Not for: stopping or delaying the start of apps (it only closes folders and warns), ZFS pools outside MOS's pool list, or a server with no storage pools.",
+  "description": "Keeps writes out of the folder of a missing pool.\n\nWhy: when a pool is not mounted, its folder under /mnt is in memory. What an app writes there fills memory and is gone at the next restart.\n\nPool Guard closes the folder of a pool that is not mounted, so containers, VMs and programs cannot start new data there (what already lies in the folder is not closed), warns with the names of the apps that use the pool, and shows the state of every pool. Mounting is not affected.\n\nPick it when apps keep data on pools that can be missing or get unmounted, ex. a removable or unreliable disk. Not for: stopping or delaying the start of apps (it only closes folders and warns), ZFS pools outside MOS's pool list, or a server with no storage pools.",
   "category": [
     "Utilities"
   ],
