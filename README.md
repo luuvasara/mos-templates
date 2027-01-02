@@ -31,6 +31,7 @@ To add it in MOS, open Settings, System Configuration, MOS Hub Settings and ente
 | [LAN Bridge](https://github.com/luuvasara/mos-lan-bridge) | plugin | Lets the server and its containers on br0 reach each other, on a bridge network on br0 |
 | [History](https://github.com/luuvasara/mos-history) | plugin | Graphs of temperatures, load, UPS and pools over time |
 | [Time Machine](https://github.com/luuvasara/mos-time-machine) | plugin | Test version: backs up Macs to a share on this server |
+| [Import](https://github.com/luuvasara/mos-array-import) | plugin | Takes over an Unraid array and pools without formatting a disk |
 | [DiskSpeed](https://github.com/jbartlett777/DiskSpeed) | app, by jbartlett777 | Measures the read speed of each disk from its start to its end and keeps the results |
 
 DiskSpeed runs privileged and sends disk models to its author's drive database. Its template says what is sent and when.
